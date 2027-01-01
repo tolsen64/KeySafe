@@ -6,7 +6,7 @@ A free password manager for Windows. Your logins stay in an encrypted file on yo
 
 [Download KeySafe.zip](../../releases/latest/download/KeySafe.zip)
 
-Needs 64-bit Windows 10 or 11. Unzip it into a folder you will keep, then run `BoycoT.KeySafe.exe`. The manual is in the zip and under **Help** in the app.
+Needs 64-bit Windows 10 or 11. Unzip it into a folder you will keep, then run `BoycoT.KeySafe.exe`. To read the manual, choose **Help** in the app or press F1.
 
 Windows may say it protected your PC, because the app isn't signed. If you trust this download, choose **More info**, then **Run anyway**.
 
@@ -17,4 +17,4 @@ Windows may say it protected your PC, because the app isn't signed. If you trust
 
 ## License
 
-Free for everyone to use, change and share, at home or at work. Nobody may sell it. The full license is in the zip.
+Free for everyone to use, change and share, at home or at work. Nobody may sell it. To read the full license, choose **Help**, then **License** in the app.
